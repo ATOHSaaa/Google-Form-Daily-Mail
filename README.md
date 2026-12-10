@@ -6,7 +6,7 @@ Google フォームに届いた回答が何件あるかを、毎日メールで�
 
 ## 公開 URL
 
-| 種別 | URL | 確認結果（2025 年 12 月時点） |
+| 種別 | URL | 確認結果（2026 年 12 月時点） |
 | --- | --- | --- |
 | リポジトリ | https://github.com/ATOHSaaa/Google-Form-Daily-Mail | HTTP 200（公開） |
 | GitHub Pages（`*.github.io`） | — | 未設定（API で Pages サイトなし） |
